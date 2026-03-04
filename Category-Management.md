@@ -1,5 +1,7 @@
 # Category Services
 
+Here we have detailed informations about the services of `API-CoreData` such as request parameters needed, endpoint and a flowchart.
+
 ## Category Registration
 
 To register a new category, you need to provide the following information:

@@ -1,6 +1,6 @@
 # Services
 
-Here we have detailed informations about the services of `API-CoreData` such as request parameters needed, endpoint and a flowchart.
+Here we have detailed informations about the services related to `API-CoreData` **Category** domain such as request parameters needed, endpoint and a flowchart.
 
 ## Registration
 

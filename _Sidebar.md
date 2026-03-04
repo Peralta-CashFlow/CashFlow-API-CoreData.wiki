@@ -11,4 +11,4 @@
     - [Registration](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#registration)
     - [Listing](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#listing)
 
-### [OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/)
+[OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/)

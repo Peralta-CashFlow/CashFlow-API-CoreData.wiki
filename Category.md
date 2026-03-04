@@ -1,3 +1,29 @@
+```mermaid
+erDiagram
+   Category
+   Category {
+      long id
+      string name
+      string color
+      string icon
+      boolean active
+      long userId
+   }
+```
+
+Category domain is used to, as its name suggests, categorize financial transactions in order to make it easier to identify spending and income patterns, organize financial records, and generate meaningful insights.
+
+A category represents a logical classification of a transaction, such as "Food", "Salary", "Transport" or "Entertainment". 
+Each category can optionally include a color and an icon to improve visual identification within the user interface.
+
+Also, categories can have at most 10 [Tags](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag),
+tags act as secondary classification elements, allowing more granular grouping within a category. 
+
+For example, a "Food" category may contain tags such as "Restaurant", "Groceries", or "Delivery". 
+This enables more detailed filtering, reporting, and analysis without increasing the number of primary categories.
+
+Tags are optional and are designed to enhance flexibility while maintaining structural consistency across the system.
+
 # Services
 
 Here we have detailed informations about the services related to `API-CoreData` **Category** domain such as request parameters needed, endpoint and a flowchart.

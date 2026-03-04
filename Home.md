@@ -1,4 +1,4 @@
-# 🧠 CashFlow – CoreData Service
+## 🧠 CoreData Service
 
 Welcome to the official documentation of the **CashFlow CoreData Service**.
 

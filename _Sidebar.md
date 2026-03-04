@@ -4,7 +4,7 @@
 - [Purpose](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
 - [Architecture Role](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
 
-### [Domain]
+### Domain
 
 - [Category](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category)
   - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#services)

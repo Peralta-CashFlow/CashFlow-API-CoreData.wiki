@@ -1,8 +1,3 @@
-# Category
-
-This is the base CashFlow data responsible for, as it's name says, categorization of expenses and incomes making it easier 
-to track and organize your financial life.
-
 # Category Services
 
 ## Category Registration

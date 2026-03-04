@@ -1,5 +1,6 @@
 ```mermaid
 erDiagram
+   direction LR
    Category ||--o{ Tag : contains
    Category {
       long id

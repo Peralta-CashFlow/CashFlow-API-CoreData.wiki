@@ -9,11 +9,7 @@ This service is responsible for managing the **master data** of the CashFlow eco
 CoreData centralizes application base information such as:
 
 - Categories
-- Accounts
-- Institutions
 - Tags
-- Currencies
-- Application settings
 
 This service **does not handle financial transactions or balance calculations**.  
 

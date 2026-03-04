@@ -3,11 +3,7 @@
 This is the base CashFlow data responsible for, as it's name says, categorization of expenses and incomes making it easier 
 to track and organize your financial life.
 
-# Summary
-
-- [Category](#category)
-  - [Registration](#category-registration)
-  - [List](#category-list)
+# Category Services
 
 ## Category Registration
 

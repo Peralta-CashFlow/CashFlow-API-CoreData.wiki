@@ -1,6 +1,6 @@
 ```mermaid
 erDiagram
-   Category
+   Category ||--o{ Tag : contains
    Category {
       long id
       string name
@@ -8,6 +8,11 @@ erDiagram
       string icon
       boolean active
       long userId
+   }
+   Tag {
+      long id
+      string name
+      Category category
    }
 ```
 

@@ -1,6 +1,5 @@
-CashFlow – CoreData Service  
-Official Documentation  
+© 2026 CashFlow Project  
+CoreData Service Documentation  
 
-If you find inconsistencies or have suggestions, feel free to open an Issue or Pull Request.
-
-Built with ❤️ to simplify financial management.
+Maintained by the CashFlow Team.  
+For improvements or questions, please open an Issue in this repository.

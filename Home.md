@@ -15,13 +15,13 @@ architecture-beta
     prometheus:B -- T:grafana
 ```
 
-## 🧠 CoreData Service
+## CoreData Service
 
 Welcome to the official documentation of the **CashFlow CoreData Service**.
 
 This service is responsible for managing the **master data** of the CashFlow ecosystem — providing structured, validated, and reusable information across the platform.
 
-## 🎯 Purpose
+## Purpose
 
 CoreData centralizes application base information such as:
 
@@ -30,7 +30,7 @@ CoreData centralizes application base information such as:
 
 This service **does not handle financial transactions or balance calculations**.  
 
-## 🏗 Architecture Role
+## Architecture Role
 
 Within the CashFlow microservices architecture, CoreData acts as:
 

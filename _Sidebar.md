@@ -1,8 +1,8 @@
 ### [Home](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
 
-- [CoreData Service](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
-- [Purpose](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
-- [Architecture Role](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki)
+- [CoreData Service](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#coredata-service)
+- [Purpose](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#purpose)
+- [Architecture Role](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#architecture-role)
 
 ### Domain
 
@@ -10,5 +10,7 @@
   - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#services)
     - [Registration](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#registration)
     - [Listing](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#listing)
+    - [Get by ID](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#get-by-id)
+    - [Update](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#update)
 
 #### [OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/)

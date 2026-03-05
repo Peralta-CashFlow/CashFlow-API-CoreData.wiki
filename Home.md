@@ -1,4 +1,3 @@
-
 ```mermaid
 architecture-beta
     group api(cloud)[Container]
@@ -6,9 +5,14 @@ architecture-beta
     service db(database)[PostgreSQL] in api
     service redis(disk)[Redis] in api
     service server(server)[API CoreData] in api
+    service prometheus(server)[Prometheus] in api
+    service grafana(disk)[Grafana] in api
 
     db:L -- R:server
     redis:T -- B:server
+
+    server:L -- R:prometheus
+    prometheus:B -- T:grafana
 ```
 
 ## 🧠 CoreData Service

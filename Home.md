@@ -1,3 +1,16 @@
+
+```mermaid
+architecture-beta
+    group api(cloud)[Container]
+
+    service db(database)[PostgreSQL] in api
+    service redis(disk)[Redis] in api
+    service server(server)[API CoreData] in api
+
+    db:L -- R:server
+    redis:T -- B:server
+```
+
 ## 🧠 CoreData Service
 
 Welcome to the official documentation of the **CashFlow CoreData Service**.

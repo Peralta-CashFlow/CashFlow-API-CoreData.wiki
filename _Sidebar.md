@@ -12,5 +12,9 @@
     - [Listing](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#listing)
     - [Get by ID](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#get-by-id)
     - [Update](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#update)
+    - [Delete By ID](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#delete-by-id)
+- [Tag](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag)
+  - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag#services)
+    - [Update](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag#update)
 
 #### [OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/)

@@ -23,12 +23,7 @@ A category represents a logical classification of a transaction, such as "Food",
 Each category can optionally include a color and an icon to improve visual identification within the user interface.
 
 Also, categories can have at most 10 [Tags](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag),
-tags act as secondary classification elements, allowing more granular grouping within a category. 
-
-For example, a "Food" category may contain tags such as "Restaurant", "Groceries", or "Delivery". 
-This enables more detailed filtering, reporting, and analysis without increasing the number of primary categories.
-
-Tags are optional and are designed to enhance flexibility while maintaining structural consistency across the system.
+tags act as secondary classification elements, allowing more granular grouping within a category.
 
 # Services
 
@@ -162,3 +157,48 @@ The system will validate the information received to check if all data is valid,
 ### Endpoint
 
 `[PATCH] /api/core/category`
+
+### Flowchart
+
+```mermaid
+flowchart
+    A((START)) --> B
+    B[Query database for category with provided ID] --> C
+    C{Category exists for the user?} -- Yes --> D{Category name is unique for the user?}
+    C -- No --> E[Return 404 - Not Found]
+    D -- Yes --> F[Update category and tags]
+    D -- No --> G[Return 400 - Bad Request]
+    F --> H[Delete user cache for category listing]
+    H --> I[Return 200 - Updated category details]
+    
+    style A stroke:#FF6D00
+    style E stroke:#D50000
+    style G stroke:#D50000
+    style I stroke:#00C853
+```
+
+⚠️ **Checkout [update Tag service](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Tag#update) to understand the service flow.**
+
+## Delete by ID
+
+To delete an existing category, you need to provide the category ID as a path parameter in the request.
+
+## Endpoint
+
+`[DELETE] /api/core/category/{categoryId}`
+
+### Flowchart
+
+```mermaid
+flowchart
+    A((START)) --> B
+    B[Query database for category with provided ID] --> C
+    C{Category exists for the user?} -- Yes --> D[Delete the category logically]
+    C -- No --> E[Return 404 - Not Found]
+    D --> F[Delete user cache for category listing]
+    F --> G[Return 200 - Category deleted successfully]
+    
+    style A stroke:#FF6D00
+    style E stroke:#D50000
+    style G stroke:#00C853
+```

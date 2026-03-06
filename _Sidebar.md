@@ -2,7 +2,9 @@
 
 - [CoreData Service](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#coredata-service)
 - [Purpose](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#purpose)
+- [API Documentation](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#api-documentation)
 - [Architecture Role](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#architecture-role)
+- [Repository](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki#repository)
 
 ### Domain
 

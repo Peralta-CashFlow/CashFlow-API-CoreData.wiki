@@ -56,13 +56,13 @@ To update a category existing tags, you need to provide the following list of ob
 
 The system will validate the information received to check if all data is valid and if the tag does not already exists within the category.
 
-### Endpoint
+## Endpoint
 
 There is no endpoint for creating or updating tags, instead, tags are managed through the [category update](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData/wiki/Category#update) endpoint:
 
 `[PATCH] /api/core/category`
 
-### Flowchart
+## Flowchart
 
 ```mermaid
 flowchart

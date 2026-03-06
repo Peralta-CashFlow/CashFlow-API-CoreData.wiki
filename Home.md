@@ -44,4 +44,6 @@ Within the CashFlow microservices architecture, CoreData acts as:
 - A **low-volatility domain**
 - A **shared reference service** for other APIs
 
-### The full source code for this service is available in this [repository](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData)
+## Repository
+
+The full source code for this service is available in this [repository](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData)

@@ -30,7 +30,7 @@ CoreData centralizes application base information such as:
 
 This service **does not handle financial transactions or balance calculations**.  
 
-### API Documentation
+## API Documentation
 
 The complete API contract — including request bodies, responses, and validation rules — is available through the [OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/) specification provided by the project.
 

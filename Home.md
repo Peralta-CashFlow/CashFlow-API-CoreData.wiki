@@ -30,6 +30,12 @@ CoreData centralizes application base information such as:
 
 This service **does not handle financial transactions or balance calculations**.  
 
+### API Documentation
+
+The complete API contract — including request bodies, responses, and validation rules — is available through the [OpenAPI](https://peralta-cashflow.github.io/CashFlow-API-CoreData/) specification provided by the project.
+
+Developers integrating with this API should also consult the OpenAPI documentation to understand the available endpoints and their usage.
+
 ## Architecture Role
 
 Within the CashFlow microservices architecture, CoreData acts as:
@@ -37,3 +43,5 @@ Within the CashFlow microservices architecture, CoreData acts as:
 - A **Master Data Provider**
 - A **low-volatility domain**
 - A **shared reference service** for other APIs
+
+### The full source code for this service is available in this [repository](https://github.com/Peralta-CashFlow/CashFlow-API-CoreData)
